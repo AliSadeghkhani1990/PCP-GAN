@@ -165,7 +165,8 @@ If you use this code or the associated models, please cite:
   author  = {Sadeghkhani, Ali and Bennett, Brandon and Babaei, Masoud and Rabbani, Arash},
   journal = {Computational Geosciences},
   volume  = {30},
-  number  = {62},
+  number  = {4},
+  pages   = {62},
   year    = {2026},
   doi     = {10.1007/s10596-026-10465-y}
 }
